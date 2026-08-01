@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Manage Questions | Cloud-Based Online Examination Portal</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+}
+
+
+header{
+    background:#2563eb;
+    color:white;
+    padding:18px 35px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+
+header h1{
+    font-size:28px;
+}
+
+
+header a{
+    text-decoration:none;
+    color:white;
+    background:#dc2626;
+    padding:10px 18px;
+    border-radius:8px;
+}
+
+
+.container{
+    width:90%;
+    max-width:900px;
+    margin:40px auto;
+}
+
+
+.card{
+
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+}
+
+
+.card h2{
+
+    color:#2563eb;
+    margin-bottom:25px;
+
+}
+
+
+.form-group{
+
+    margin-bottom:18px;
+
+}
+
+
+label{
+
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+
+}
+
+
+input,textarea,select{
+
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+
+}
+
+
+textarea{
+
+    height:100px;
+    resize:none;
+
+}
+
+
+button{
+
+    padding:12px 25px;
+    background:#16a34a;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+
+}
+
+
+button:hover{
+
+    background:#15803d;
+
+}
+
+
+.info{
+
+    margin-top:25px;
+    background:#eef4ff;
+    padding:15px;
+    border-left:5px solid #2563eb;
+    border-radius:8px;
+
+}
+
+
+footer{
+
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:18px;
+    margin-top:40px;
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>
+Manage Questions
+</h1>
+
+<a href="admin-dashboard.html">
+← Dashboard
+</a>
+
+</header>
+
+
+
+
+<div class="container">
+
+
+<div class="card">
+
+
+<h2>
+Add New MCQ Question
+</h2>
+
+
+
+<form id="questionForm">
+
+
+
+<div class="form-group">
+
+<label>
+Subject
+</label>
+
+<select id="subject">
+
+<option>Cloud Computing</option>
+<option>Operating Systems</option>
+<option>Database Management System</option>
+<option>Computer Networks</option>
+<option>Software Engineering</option>
+<option>Artificial Intelligence</option>
+
+</select>
+
+</div>
+
+
+
+
+<div class="form-group">
+
+<label>
+Question
+</label>
+
+<textarea 
+id="question"
+placeholder="Enter question"
+required></textarea>
+
+</div>
+
+
+
+
+<div class="form-group">
+
+<label>
+Option A
+</label>
+
+<input 
+type="text"
+id="optionA"
+placeholder="Enter Option A"
+required>
+
+</div>
+
+
+
+
+<div class="form-group">
+
+<label>
+Option B
+</label>
+
+<input 
+type="text"
+id="optionB"
+placeholder="Enter Option B"
+required>
+
+</div>
+
+
+
+
+<div class="form-group">
+
+<label>
+Option C
+</label>
+
+<input 
+type="text"
+id="optionC"
+placeholder="Enter Option C"
+required>
+
+</div>
+
+
+
+
+<div class="form-group">
+
+<label>
+Option D
+</label>
+
+<input 
+type="text"
+id="optionD"
+placeholder="Enter Option D"
+required>
+
+</div>
+
+
+
+
+<div class="form-group">
+
+<label>
+Correct Answer
+</label>
+
+<input 
+type="text"
+id="correctAnswer"
+placeholder="Enter Correct Answer"
+required>
+
+</div>
+
+
+
+
+<button type="submit">
+Add Question
+</button>
+
+
+
+</form>
+
+
+
+
+<div class="info">
+
+<strong>Note:</strong>
+Questions will be stored in Firebase Firestore and displayed during student examination.
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+<footer>
+
+© 2026 Cloud-Based Online Examination Portal | Manage Questions
+
+</footer>
+
+
+
+<script type="module" src="firebase-config.js"></script>
+
+<script type="module" src="manage-questions.js"></script>
+
+
+</body>
+
+</html>

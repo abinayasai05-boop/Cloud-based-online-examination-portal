@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Results | Cloud-Based Online Examination Portal</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+}
+
+header{
+    background:#2563eb;
+    color:#fff;
+    padding:18px 35px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+header h1{
+    font-size:28px;
+}
+
+header a{
+    text-decoration:none;
+    color:#fff;
+    background:#dc2626;
+    padding:10px 18px;
+    border-radius:8px;
+}
+
+.container{
+    width:95%;
+    max-width:1200px;
+    margin:35px auto;
+}
+
+.card{
+    background:#fff;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.card h2{
+    color:#2563eb;
+    margin-bottom:20px;
+}
+
+.search{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    margin-bottom:20px;
+    font-size:15px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#2563eb;
+    color:#fff;
+    padding:14px;
+}
+
+td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+}
+
+tr:nth-child(even){
+    background:#f8fafc;
+}
+
+.pass{
+    color:#16a34a;
+    font-weight:bold;
+}
+
+.fail{
+    color:#dc2626;
+    font-weight:bold;
+}
+
+.btn{
+    text-decoration:none;
+    padding:7px 14px;
+    border-radius:6px;
+    color:#fff;
+}
+
+.view{
+    background:#2563eb;
+}
+
+.delete{
+    background:#dc2626;
+}
+
+footer{
+    background:#111827;
+    color:#fff;
+    text-align:center;
+    padding:18px;
+    margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Student Results</h1>
+<a href="admin-dashboard.html">← Dashboard</a>
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Examination Results</h2>
+
+<input type="text" class="search" placeholder="Search by Name or Register Number">
+
+<table>
+
+<tr>
+<th>ID</th>
+<th>Student Name</th>
+<th>Register No.</th>
+<th>Subject</th>
+<th>Score</th>
+<th>Percentage</th>
+<th>Status</th>
+<th>View</th>
+<th>Delete</th>
+</tr>
+
+<tr>
+<td>1</td>
+<td>Abinaya Sai</td>
+<td>22CSE001</td>
+<td>Cloud Computing</td>
+<td>5 / 5</td>
+<td>100%</td>
+<td class="pass">PASS</td>
+<td><a href="#" class="btn view">View</a></td>
+<td><a href="#" class="btn delete">Delete</a></td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Rahul Kumar</td>
+<td>22CSE002</td>
+<td>Operating Systems</td>
+<td>4 / 5</td>
+<td>80%</td>
+<td class="pass">PASS</td>
+<td><a href="#" class="btn view">View</a></td>
+<td><a href="#" class="btn delete">Delete</a></td>
+</tr>
+
+<tr>
+<td>3</td>
+<td>Priya Sharma</td>
+<td>22CSE003</td>
+<td>Database Management System</td>
+<td>2 / 5</td>
+<td>40%</td>
+<td class="fail">FAIL</td>
+<td><a href="#" class="btn view">View</a></td>
+<td><a href="#" class="btn delete">Delete</a></td>
+</tr>
+
+<tr>
+<td>4</td>
+<td>Arun Kumar</td>
+<td>22CSE004</td>
+<td>Computer Networks</td>
+<td>5 / 5</td>
+<td>100%</td>
+<td class="pass">PASS</td>
+<td><a href="#" class="btn view">View</a></td>
+<td><a href="#" class="btn delete">Delete</a></td>
+</tr>
+
+<tr>
+<td>5</td>
+<td>Divya</td>
+<td>22CSE005</td>
+<td>Artificial Intelligence</td>
+<td>3 / 5</td>
+<td>60%</td>
+<td class="pass">PASS</td>
+<td><a href="#" class="btn view">View</a></td>
+<td><a href="#" class="btn delete">Delete</a></td>
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 Cloud-Based Online Examination Portal | Admin Results
+</footer>
+<script type="module" src="firebase-config.js"></script>
+<script type="module" src="script.js"></script>
+
+
+</body>
+</html>

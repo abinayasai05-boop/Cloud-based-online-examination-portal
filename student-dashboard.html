@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student Dashboard | Cloud-Based Online Examination Portal</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+}
+
+
+/* Header */
+
+header{
+
+    background:#2563eb;
+    color:#fff;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 40px;
+
+}
+
+
+header h2{
+
+    font-size:28px;
+
+}
+
+
+header a{
+
+    text-decoration:none;
+    color:#fff;
+    background:#dc2626;
+    padding:10px 18px;
+    border-radius:6px;
+
+}
+
+
+
+/* Welcome Section */
+
+.welcome{
+
+    background:#fff;
+    margin:25px;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+
+}
+
+
+.welcome h1{
+
+    color:#2563eb;
+
+}
+
+
+.welcome p{
+
+    margin-top:10px;
+    color:#555;
+
+}
+
+
+
+/* Cards */
+
+.container{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:20px;
+    padding:25px;
+
+}
+
+
+.card{
+
+    background:#fff;
+    padding:25px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+
+}
+
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+.card h3{
+
+    color:#2563eb;
+    margin-bottom:15px;
+
+}
+
+
+.card p{
+
+    color:#666;
+    margin-bottom:20px;
+
+}
+
+
+.btn{
+
+    display:inline-block;
+    text-decoration:none;
+    background:#2563eb;
+    color:#fff;
+    padding:12px 20px;
+    border-radius:8px;
+
+}
+
+
+.btn:hover{
+
+    background:#1d4ed8;
+
+}
+
+
+
+/* Footer */
+
+footer{
+
+    background:#111827;
+    color:#fff;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h2>
+Student Dashboard
+</h2>
+
+
+<a href="index.html">
+Logout
+</a>
+
+
+</header>
+
+
+
+
+<section class="welcome">
+
+<h1>
+Welcome, Student 👋
+</h1>
+
+<p>
+Select an option below to continue.
+</p>
+
+</section>
+
+
+
+
+<div class="container">
+
+
+
+<div class="card">
+
+<h3>
+📚 Available Exams
+</h3>
+
+<p>
+View all active examinations and start your exam.
+</p>
+
+<a href="available-Exams.html" class="btn">
+Open
+</a>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+ℹ Exam Instructions
+</h3>
+
+<p>
+Read examination rules before attending an exam.
+</p>
+
+<a href="instructions.html" class="btn">
+Read
+</a>
+
+</div>
+
+
+
+
+<div class="card">
+
+<h3>
+📊 Results
+</h3>
+
+<p>
+Check your examination marks and performance.
+</p>
+
+<a href="result.html" class="btn">
+View Results
+</a>
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<footer>
+
+© 2026 Cloud-Based Online Examination Portal | Student Dashboard
+
+</footer>
+
+
+
+</body>
+
+</html>

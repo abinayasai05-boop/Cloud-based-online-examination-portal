@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Exam Settings | Cloud-Based Online Examination Portal</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+}
+
+
+header{
+    background:#2563eb;
+    color:white;
+    padding:18px 35px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+
+header h1{
+    font-size:28px;
+}
+
+
+header a{
+    text-decoration:none;
+    color:white;
+    background:#dc2626;
+    padding:10px 18px;
+    border-radius:8px;
+}
+
+
+.container{
+    width:90%;
+    max-width:900px;
+    margin:40px auto;
+}
+
+
+.card{
+
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+}
+
+
+.card h2{
+
+    color:#2563eb;
+    margin-bottom:25px;
+
+}
+
+
+.form-group{
+
+    margin-bottom:20px;
+
+}
+
+
+label{
+
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+
+}
+
+
+input,select{
+
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+
+}
+
+
+button{
+
+    padding:12px 22px;
+    border:none;
+    border-radius:8px;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+
+}
+
+
+.save{
+
+    background:#16a34a;
+
+}
+
+
+.reset{
+
+    background:#dc2626;
+
+}
+
+
+.info{
+
+    margin-top:30px;
+    background:#eef4ff;
+    border-left:5px solid #2563eb;
+    padding:15px;
+    border-radius:8px;
+
+}
+
+
+footer{
+
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:18px;
+    margin-top:40px;
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>
+Exam Settings
+</h1>
+
+<a href="admin-dashboard.html">
+← Dashboard
+</a>
+
+</header>
+
+
+
+<div class="container">
+
+
+<div class="card">
+
+
+<h2>
+Configure Examination
+</h2>
+
+
+
+<form id="examSettingsForm">
+
+
+
+<div class="form-group">
+
+<label>
+Subject
+</label>
+
+<select id="subject">
+
+<option>Cloud Computing</option>
+<option>Operating Systems</option>
+<option>Database Management System</option>
+<option>Computer Networks</option>
+<option>Software Engineering</option>
+<option>Artificial Intelligence</option>
+
+</select>
+
+</div>
+
+
+
+
+<div class="form-group">
+
+<label>
+Exam Duration (Minutes)
+</label>
+
+<input 
+type="number"
+id="duration"
+value="15"
+min="1">
+
+</div>
+
+
+
+
+<div class="form-group">
+
+<label>
+Number of Questions
+</label>
+
+<input 
+type="number"
+id="totalQuestions"
+value="5"
+min="1">
+
+</div>
+
+
+
+
+<div class="form-group">
+
+<label>
+Exam Date
+</label>
+
+<input 
+type="date"
+id="examDate">
+
+</div>
+
+
+
+
+<div class="form-group">
+
+<label>
+Start Time
+</label>
+
+<input 
+type="time"
+id="startTime">
+
+</div>
+
+
+
+
+<div class="form-group">
+
+<label>
+End Time
+</label>
+
+<input 
+type="time"
+id="endTime">
+
+</div>
+
+
+
+
+<div class="form-group">
+
+<label>
+Exam Status
+</label>
+
+<select id="status">
+
+<option>Active</option>
+<option>Inactive</option>
+
+</select>
+
+</div>
+
+
+
+
+<button type="submit" class="save">
+Save Settings
+</button>
+
+
+<button type="reset" class="reset">
+Reset
+</button>
+
+
+
+</form>
+
+
+
+<div class="info">
+
+<strong>Note:</strong>
+These settings will be stored in Firebase and automatically used for student examinations.
+
+</div>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+<footer>
+
+© 2026 Cloud-Based Online Examination Portal | Exam Settings
+
+</footer>
+
+
+
+
+<script type="module" src="firebase-config.js"></script>
+
+<script type="module" src="exam-settings.js"></script>
+
+
+</body>
+
+</html>

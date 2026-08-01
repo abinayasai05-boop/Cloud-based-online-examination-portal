@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cloud Computing Exam | Online Examination Portal</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f1f5f9;
+}
+
+header{
+    background:#2563eb;
+    color:white;
+    padding:25px;
+    text-align:center;
+}
+
+header h1{
+    margin-bottom:10px;
+}
+
+.timer-box{
+    margin-top:15px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+#timer{
+    background:#dc2626;
+    padding:8px 15px;
+    border-radius:8px;
+}
+
+
+.container{
+    width:90%;
+    max-width:900px;
+    margin:30px auto;
+}
+
+
+.exam-card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px20px rgba(0,0,0,0.15);
+}
+
+
+.question{
+    background:#f8fafc;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    border-left:5px solid #2563eb;
+}
+
+
+.question h3{
+    color:#1e293b;
+    margin-bottom:15px;
+}
+
+
+.option{
+    display:block;
+    margin:12px 0;
+    cursor:pointer;
+}
+
+
+.option input{
+    margin-right:10px;
+}
+
+
+button{
+
+    width:100%;
+    padding:15px;
+    background:#16a34a;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+
+}
+
+
+button:hover{
+
+    background:#15803d;
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>
+☁ Cloud Computing Examination
+</h1>
+
+<p>
+Duration: 8 Minutes | Total Questions: 5
+</p>
+
+<div class="timer-box">
+
+Time Left:
+<span id="timer">
+08:00
+</span>
+
+</div>
+
+</header>
+
+
+
+<div class="container">
+
+<div class="exam-card">
+
+
+<form>
+
+
+<div class="question">
+
+<h3>
+1. Which cloud service model provides a complete development environment?
+</h3>
+
+<label class="option">
+<input type="radio" name="q1" value="IaaS">IaaS
+</label>
+
+<label class="option">
+<input type="radio" name="q1" value="PaaS">PaaS
+</label>
+
+<label class="option">
+<input type="radio" name="q1" value="SaaS">SaaS
+</label>
+
+<label class="option">
+<input type="radio" name="q1" value="DaaS">DaaS
+</label>
+
+</div>
+
+
+
+<div class="question">
+
+<h3>
+2. The ability of cloud resources to increase or decrease based on demand is called?
+</h3>
+
+<label class="option">
+<input type="radio" name="q2" value="Virtualization">Virtualization
+</label>
+
+<label class="option">
+<input type="radio" name="q2" value="Elasticity">Elasticity
+</label>
+
+<label class="option">
+<input type="radio" name="q2" value="Encryption">Encryption
+</label>
+
+<label class="option">
+<input type="radio" name="q2" value="Migration">Migration
+</label>
+
+</div>
+
+
+
+<div class="question">
+
+<h3>
+3. Which cloud deployment model is used by a single organization?
+</h3>
+
+<label class="option">
+<input type="radio" name="q3" value="Public Cloud">Public Cloud
+</label>
+
+<label class="option">
+<input type="radio" name="q3" value="Private Cloud">Private Cloud
+</label>
+
+<label class="option">
+<input type="radio" name="q3" value="Hybrid Cloud">Hybrid Cloud
+</label>
+
+<label class="option">
+<input type="radio" name="q3" value="Community Cloud">Community Cloud
+</label>
+
+</div>
+
+
+
+<div class="question">
+
+<h3>
+4. Virtualization allows:
+</h3>
+
+<label class="option">
+<input type="radio" name="q4" value="Multiple virtual machines on one physical server">
+Multiple virtual machines on one physical server
+</label>
+
+<label class="option">
+<input type="radio" name="q4" value="Only one operating system">
+Only one operating system
+</label>
+
+<label class="option">
+<input type="radio" name="q4" value="Removing internet connection">
+Removing internet connection
+</label>
+
+<label class="option">
+<input type="radio" name="q4" value="Deleting storage">
+Deleting storage
+</label>
+
+</div>
+
+
+
+<div class="question">
+
+<h3>
+5. Pay-as-you-Go model means:
+</h3>
+
+<label class="option">
+<input type="radio" name="q5" value="Fixed payment">
+Fixed payment
+</label>
+
+<label class="option">
+<input type="radio" name="q5" value="Payment based on resource usage">
+Payment based on resource usage
+</label>
+
+<label class="option">
+<input type="radio" name="q5" value="Free service">
+Free service
+</label>
+
+<label class="option">
+<input type="radio" name="q5" value="Annual license">
+Annual license
+</label>
+
+</div>
+
+
+
+<button type="button" onclick="submitExam()">
+Submit Exam
+</button>
+
+
+</form>
+
+
+</div>
+
+</div>
+
+
+
+<script>
+
+let time = 8 * 60;
+let submitted = false;
+
+
+let timer = setInterval(function(){
+
+
+let minutes = Math.floor(time/60);
+let seconds = time % 60;
+
+
+document.getElementById("timer").innerHTML =
+minutes + ":" + (seconds < 10 ? "0" : "") + seconds;
+
+
+time--;
+
+
+if(time < 0){
+
+clearInterval(timer);
+
+alert("Time Completed! Exam Submitted");
+
+submitExam();
+
+}
+
+
+},1000);
+
+
+
+
+
+function submitExam(){
+
+
+if(submitted){
+return;
+}
+
+submitted=true;
+
+
+clearInterval(timer);
+
+
+let score=0;
+
+
+let answers={
+
+q1:"PaaS",
+q2:"Elasticity",
+q3:"Private Cloud",
+q4:"Multiple virtual machines on one physical server",
+q5:"Payment based on resource usage"
+
+};
+
+
+
+for(let q in answers){
+
+let answer=document.querySelector(
+'input[name="'+q+'"]:checked'
+);
+
+
+if(answer && answer.value===answers[q]){
+
+score++;
+
+}
+
+}
+
+
+
+localStorage.setItem("score",score);
+
+localStorage.setItem(
+"subject",
+"Cloud Computing"
+);
+
+
+
+window.location.href="result.html";
+
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>
