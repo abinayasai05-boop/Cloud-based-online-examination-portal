@@ -1,10 +1,5 @@
 ☁️ Cloud-Based Online Examination Portal
 
-"Project Type" (https://img.shields.io/badge/Project-Web%20Application-blue)
-"Frontend" (https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS%20%7C%20JavaScript-orange)
-"Backend" (https://img.shields.io/badge/Backend-Firebase-yellow)
-"Database" (https://img.shields.io/badge/Database-Firestore-red)
-
 A Cloud-Based Online Examination Portal is a web application designed to conduct online examinations efficiently through a digital platform. The system provides separate modules for students and administrators, enabling students to participate in online exams and administrators to manage the examination process.
 
 The project is developed using HTML, CSS, JavaScript, and Firebase to provide a simple, secure, and scalable examination environment.
@@ -34,7 +29,8 @@ Currently, the Cloud Computing subject includes preloaded MCQs. Future enhanceme
 
 🔗 Website Link:
 
-"Cloud-Based Online Examination Portal" (YOUR-WEBSITE-LINK)
+"Cloud-Based Online Examination Portal" 
+https://abinayasai05-boop.github.io/Cloud-based-online-examination-portal/student-dashboard.html
 
 ---
 
@@ -42,31 +38,24 @@ Currently, the Cloud Computing subject includes preloaded MCQs. Future enhanceme
 
 🏠 Home Page
 
-"Home Page" (screenshots/home.png)
-
-👨‍🎓 Student Login
-
-"Student Login" (screenshots/student-login.png)
+<img width="1080" height="2408" alt="1000091602" src="https://github.com/user-attachments/assets/d14a7611-b8e4-4e4c-bb3e-e7b43dd6f5ac" />
 
 👨‍💻 Admin Login
 
-"Admin Login" (screenshots/admin-login.png)
+<img width="1080" height="2408" alt="1000091603" src="https://github.com/user-attachments/assets/c2f070b4-7957-48a9-ba74-e4c377794dab" />
 
 📚 Student Dashboard
 
-"Student Dashboard" (screenshots/student-dashboard.png)
+<img width="1080" height="2408" alt="1000091605" src="https://github.com/user-attachments/assets/c02b5432-2c3a-40b7-a3b1-4233d2f51999" />
+
 
 📝 Online Examination
 
-"Online Examination" (screenshots/exam.png)
+<img width="1080" height="2408" alt="1000091606" src="https://github.com/user-attachments/assets/feebf84c-428b-48e6-9a5b-c83a198602cf" />
 
 📊 Result Page
 
-"Result Page" (screenshots/result.png)
-
-⚙️ Admin Dashboard
-
-"Admin Dashboard" (screenshots/admin-dashboard.png)
+<img width="1080" height="2408" alt="1000091607" src="https://github.com/user-attachments/assets/c8b977bf-5341-46d1-9e1b-440f7ed47851" />
 
 ---
 
@@ -136,8 +125,7 @@ Cloud Computing| ✅ 5 MCQs Available
 Frontend
 
 - HTML5
-- CSS
-- JavaScript (ES6)
+- JavaScript 
 
 Backend & Database
 
