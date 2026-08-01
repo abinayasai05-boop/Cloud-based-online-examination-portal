@@ -38,24 +38,24 @@ https://abinayasai05-boop.github.io/Cloud-based-online-examination-portal/studen
 
 🏠 Home Page
 
-<img width="1080" height="2408" alt="1000091602" src="https://github.com/user-attachments/assets/d14a7611-b8e4-4e4c-bb3e-e7b43dd6f5ac" />
+<img width="1080" height="2330" alt="1000091602" src="https://github.com/user-attachments/assets/76d574c9-b702-4e02-af8c-1416401e6f96" />
+
 
 👨‍💻 Admin Login
+<img width="1077" height="2332" alt="1000091603" src="https://github.com/user-attachments/assets/36f8e627-e7ab-4d06-997c-18214258107f" />
 
-<img width="1080" height="2408" alt="1000091603" src="https://github.com/user-attachments/assets/c2f070b4-7957-48a9-ba74-e4c377794dab" />
+
 
 📚 Student Dashboard
-
-<img width="1080" height="2408" alt="1000091605" src="https://github.com/user-attachments/assets/c02b5432-2c3a-40b7-a3b1-4233d2f51999" />
-
+<img width="1080" height="2332" alt="1000091604" src="https://github.com/user-attachments/assets/8492f165-cdba-40d5-839d-1c5ee07a2b31" />
 
 📝 Online Examination
+<img width="1080" height="2330" alt="1000091606" src="https://github.com/user-attachments/assets/fa2b2931-0ca3-47c8-93af-a3ab54e788f8" />
 
-<img width="1080" height="2408" alt="1000091606" src="https://github.com/user-attachments/assets/feebf84c-428b-48e6-9a5b-c83a198602cf" />
 
 📊 Result Page
+<img width="1080" height="2356" alt="1000091607" src="https://github.com/user-attachments/assets/ea0ad129-90ae-4672-a1e7-e7d319d7f690" />
 
-<img width="1080" height="2408" alt="1000091607" src="https://github.com/user-attachments/assets/c8b977bf-5341-46d1-9e1b-440f7ed47851" />
 
 ---
 
